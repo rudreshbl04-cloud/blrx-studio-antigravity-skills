@@ -28,7 +28,7 @@
   <code>Python 3.11+</code> ·
   <code>FFmpeg 9.0.2</code> ·
   <code>Remotion 4.x</code> ·
-  <code>Release: v1.0.0</code>
+  <code>Release: v1.0.1</code>
 </p>
 
 > *Disclaimer: This is an unofficial community project and is not affiliated with, endorsed by, or sponsored by Google or any tool vendor.*
@@ -175,16 +175,17 @@ blrx-studio-antigravity-skills/
 
 ## Install
 
-### (a) `npx skills add` *(Documented, Not Tested by Us)*
+### (a) `npx skills add` *(Tested by Us)*
 ```bash
 npx skills add rudreshbl04-cloud/blrx-studio-antigravity-skills -a antigravity
 ```
+*(Tested on Windows with `skills@1.10.1` and `-y` in an isolated workspace: installs all `11/11` skills into `<workspace>/.agents/skills/` and writes `skills-lock.json`. Because `skills add` installs `skills/` only, also copy `rules/00_always_on.md` into `<workspace>/.agents/rules/00_always_on.md`.)*
 
-### (b) `agy plugin install` *(Documented, Not Tested by Us)*
+### (b) `agy plugin install` *(Untested)*
 ```bash
 agy plugin install https://github.com/rudreshbl04-cloud/blrx-studio-antigravity-skills
 ```
-*(Note: This repo ships standalone `skills/` + `rules/`, not a `plugin.json` bundle; see [docs/INSTALL.md](./docs/INSTALL.md).)*
+*(Not tested: this repo ships standalone `skills/` + `rules/` rather than a `plugin.json` bundle, and `agy plugin install` targets global config rather than a workspace folder. See [docs/INSTALL.md](./docs/INSTALL.md).)*
 
 ### (c) Manual Copy into `<workspace>/.agents/skills/` *(Tested by Us)*
 Copy all 11 folders from `skills/` into `<workspace>/.agents/skills/` (or your global Antigravity skills folder) and copy `rules/00_always_on.md` into `<workspace>/.agents/rules/00_always_on.md`. Verified in an isolated temporary Antigravity workspace test (`G5`).

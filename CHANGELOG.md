@@ -2,6 +2,17 @@
 
 All notable changes to BLRX Studio Antigravity Skills are documented in this file.
 
+## [1.0.1] — 2026-12-04
+
+### Changed
+- Reworded review-gate terminology (`recall test`, `template tells`, `builder versus fresh reviewer`, `adjust values before redesigning`) across skills and references.
+- Hardened `.github/workflows/validate.yml` (`permissions: contents: read`; commit-SHA pinned `actions/checkout` and `actions/setup-python`).
+- Updated `README.md` and `docs/INSTALL.md` with verified `npx skills add` install results (`11/11` skills on Windows) and kept `agy plugin install` marked untested.
+
+### Fixed
+- Quoted `SKILL.md` frontmatter `description` fields containing `: ` (`blrx-audio`, `blrx-master-system`, `blrx-posting-package`, `blrx-style-profiles`) so strict YAML parsers used by `npx skills add` load all `11` skills cleanly.
+- Added automated checks in `tools/validate.py` for unquoted description colons and disallowed review-gate phrases.
+
 ## [1.0.0] — 2026-12-04
 
 ### Added

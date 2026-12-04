@@ -7,8 +7,12 @@
 - `tools/validate.py` + GitHub Actions CI + original geometric SVG/PNG assets (`tools/make_assets.py`)
 - Sanitized text-only `qr-code-scratch-reel` case study
 
+## Added in `v1.0.1`
+- Hardened review-gate terminology, commit-SHA pinned CI actions, and quoted skill frontmatter descriptions for strict YAML parsers
+- Verified project-local `npx skills add rudreshbl04-cloud/blrx-studio-antigravity-skills -a antigravity -y` install (`11/11` skills on Windows)
+
 ## Planned / Open Improvements
 - Cross-platform verification reports for **macOS** and **Linux** (tested paths, fontconfig behavior, `/dev/null` diagnostics)
-- Real-world testing of `npx skills add` and `agy plugin install` packaging options (including optional `plugin.json` bundle support if requested)
+- Optional `plugin.json` bundle support for `agy plugin install` if requested
 - Automated pre-render lint helper script implementing `G4` text-size & `scene_spec.json` schema checks directly in `tools/`
 - Additional verified non-dark Style Profile demo projects (`Paper Light`, `Warm Documentary`, `Minimal Mono`)

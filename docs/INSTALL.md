@@ -2,19 +2,20 @@
 
 BLRX Studio skills work with Google Antigravity's `.agents/skills/` discovery system.
 
-## Option A — `npx skills add` *(Documented, Not Tested on This Repo)*
-If you use the Skills CLI (`skills@1.10.1` documented in `free_tools_skills_mcps.md`):
+## Option A — `npx skills add` *(Tested by Us)*
+Install all `11` skills into `<workspace>/.agents/skills/` using the Skills CLI (`skills@1.10.1`; omit `-g` so installs stay project-local):
 ```bash
-npx skills add rudreshbl04-cloud/blrx-studio-antigravity-skills -a antigravity
+npx skills add rudreshbl04-cloud/blrx-studio-antigravity-skills -a antigravity -y
 ```
-> *Status:* **Documented, not tested by us** on this repository (verified `skills@1.10.1` CLI presence locally; not run against this repo).
+Then copy `rules/00_always_on.md` into `<workspace>/.agents/rules/00_always_on.md` and fill in the placeholders.
+> *Status:* **Tested by us** on Windows (`skills@1.10.1`): installed `11/11` skills into `.agents/skills/` and created `skills-lock.json` inside an isolated temporary workspace.
 
-## Option B — `agy plugin install` *(Documented, Not Tested on This Repo)*
-If using Antigravity's plugin CLI (`agy plugin --help` verified `install <target>` exists; native plugins require `plugin.json`):
+## Option B — `agy plugin install` *(Untested)*
+If using Antigravity's plugin CLI (`agy plugin help` lists `install <target>`; native plugins require `plugin.json`):
 ```bash
 agy plugin install https://github.com/rudreshbl04-cloud/blrx-studio-antigravity-skills
 ```
-> *Status:* **Documented, not tested by us** (this repository ships standalone skills under `skills/` + `rules/`, not a bundled `plugin.json`).
+> *Status:* **Untested** (not run because `agy plugin install` targets global `~/.gemini/config/plugins/` and this repository ships standalone `skills/` + `rules/` rather than a `plugin.json` plugin bundle).
 
 ## Option C — Manual Copy into Workspace or Global Skills *(Tested by Us)*
 1. Clone or download this repository.
@@ -22,7 +23,7 @@ agy plugin install https://github.com/rudreshbl04-cloud/blrx-studio-antigravity-
 3. Copy `rules/00_always_on.md` into `<workspace>/.agents/rules/00_always_on.md` and edit the `<PROJECT_ROOT>`, `<PROTECTED_PATHS>`, and `<INSTALL_THRESHOLD_MB>` placeholders.
 4. Copy `templates/*` into `<PROJECT_ROOT>/_system/templates/` (optional reference copies).
 
-> *Status:* **Tested by us** in an isolated temporary Antigravity workspace (`D:\BLRX-Projects\_publish\_test\`), validated for frontmatter, links, and `/blrx-start` dry-run order.
+> *Status:* **Tested by us** in an isolated temporary Antigravity workspace (`<temp-workspace>`), validated for frontmatter, links, and `/blrx-start` dry-run order.
 
 ## Prerequisites (Windows Tested; macOS & Linux Untested)
 - **Required for media/QA:** `ffmpeg` and `ffprobe` on `PATH` (tested with `9.0.2` on Windows).
