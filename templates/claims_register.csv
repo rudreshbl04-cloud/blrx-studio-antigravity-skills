@@ -1,0 +1,2 @@
+claim_id,claim,source_url,source_type,access_date,status,used_in_scene,notes
+C01,"Example officially confirmed technical claim.",https://example.org/docs,Official primary source,YYYY-MM-DD,Officially confirmed,S01,Verified directly on official docs page

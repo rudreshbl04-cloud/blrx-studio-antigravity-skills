@@ -1,0 +1,2 @@
+asset_id,name,source,source_url_or_path,licence,licence_url,intended_scene_ids,resolution,format,duration_s,has_watermark,verified_by_ffprobe,verified_by_frame_view,status,notes
+A01,example_demo_clip,Own local capture,<PROJECT_ROOT>/03_assets/raw/demo.mp4,Original work,N/A,S01,1080x1920,mp4,4.5,no,yes,yes,VERIFIED,Captured locally with zero private data

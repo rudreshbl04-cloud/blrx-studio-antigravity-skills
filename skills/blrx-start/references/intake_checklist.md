@@ -1,0 +1,23 @@
+# Intake Checklist & Brief Template
+
+1. Never download, install, or render during intake.
+2. Always ask platform & aspect ratio first when not explicitly stated.
+3. Keep <= 3 questions per message with 2–4 lettered options plus "You decide".
+4. If user says "you decide", choose, state why in one line, and mark `AUTO`.
+
+```text
+BRIEF
+Mode: CREATE | EDIT | HYBRID (user-chosen / AUTO)
+Execution: Normal (stage gates) | AUTO MODE
+Platform & ratio: ...
+Content style: ...
+Style Profile (look & feel): ...
+Length / voice / language: ...
+Real-world elements: ...
+Requirements: R1 ... R2 ... (MUST / SHOULD)
+Assets provided: ...
+Free-only check: all tools and assets free
+Project folder: <PROJECT_ROOT>/<project-slug>/
+Assumptions made (AUTO): ...
+Confirm, or tell me what to change.
+```

@@ -1,0 +1,38 @@
+{
+  "project": "<project-slug>",
+  "target_duration_s": 45,
+  "fps": 30,
+  "resolution": "1080x1920",
+  "safe_area": {
+    "top_px": 270,
+    "bottom_px": 670,
+    "left_px": 65,
+    "right_px": 185,
+    "verification_note": "[VERIFY by phone preview]"
+  },
+  "scenes": [
+    {
+      "id": "S01",
+      "start_s": 0.0,
+      "end_s": 3.0,
+      "purpose": "Hook: state the concrete capability or visual contrast in 0-2 s",
+      "narration": "Exact spoken words verified against claims_register.csv...",
+      "claims": ["C01"],
+      "visual": {
+        "technique": "kinetic_typography | floating_footage | fullscreen_motion_graphic | mixed",
+        "direction_formula": "[SHOT TYPE] + [CAMERA MOVEMENT] + [SUBJECT] + [ONE ACTION] + [EMOTION] + [LIGHT/ATMOSPHERE]",
+        "description": "Beat-by-beat description of what the viewer sees...",
+        "clips": [
+          {"asset_id": "A01", "in_s": 0.0, "out_s": 3.0, "role": "hero_demo"}
+        ]
+      },
+      "motion": "What moves, easing, duration, and when it settles",
+      "on_screen_text": ["HEADLINE", "BADGE"],
+      "source_label": "OFFICIAL DOCS / LOCAL TEST (or null)",
+      "transition_out": "crisp_cut | wipe | slide",
+      "sound": {"music": "intro_pulse", "sfx": ["click_001@0.1s"], "ducking": true},
+      "requirements_covered": ["R1"],
+      "status": "planned | assets_ready | built | edited | qa_passed"
+    }
+  ]
+}
