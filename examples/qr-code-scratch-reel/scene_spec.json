@@ -1,0 +1,157 @@
+{
+  "project": "qr-code-scratch-reel",
+  "target_duration_s": 41.067,
+  "total_frames": 1232,
+  "fps": 30,
+  "resolution": "1080x1920",
+  "safe_area": {
+    "top_px": 270,
+    "bottom_px": 670,
+    "left_px": 65,
+    "right_px": 185,
+    "caption_zone_y_px": [1040, 1220]
+  },
+  "scenes": [
+    {
+      "id": "S01",
+      "start_s": 0.0,
+      "end_s": 4.5,
+      "start_frame": 0,
+      "duration_frames": 135,
+      "purpose": "Hook: show a real scratched QR code scanning successfully within 2 seconds",
+      "narration": "This scratched QR code still scans. Here's why, and when it breaks.",
+      "claims": ["C08"],
+      "visual": {
+        "technique": "floating_footage_plus_kinetic_typography",
+        "description": "Near-black grid canvas (#0B0B0E). Real scratched Level-H QR card (qr_H_scratch.png, 33x33, 3.06% altered) enters at frame 0 as an electric-blue scan beam sweeps down and unlocks DECODED: PASS.",
+        "clips": [{"asset_id": "A01", "in_s": 0.0, "out_s": 4.5, "role": "hero_demo"}]
+      },
+      "motion": "Floating QR card settles in 0.35 s with slow 1.04x push-in; #2B3DFF scan beam sweeps across frames 6-42; PASS badge locks at ~1.7s.",
+      "on_screen_text": ["STILL SCANS", "DECODED: PASS", "3.06% SCRATCHED"],
+      "source_label": "LOCAL TEST · qrcode 8.2 + zxing-cpp 3.2.1",
+      "transition_out": "upward_slide_cut",
+      "sound": {"music": "intro_pulse", "sfx": ["sfx_01@0.10s", "sfx_02@1.70s"], "ducking": true},
+      "requirements_covered": ["R1", "R2", "R7", "R8", "R9", "R10"],
+      "status": "audio_synced"
+    },
+    {
+      "id": "S02",
+      "start_s": 4.5,
+      "end_s": 11.267,
+      "start_frame": 135,
+      "duration_frames": 203,
+      "purpose": "Explain the grid of square modules, three corner position-detection squares, and payload area",
+      "narration": "A QR code is a grid of square modules. Three corner squares lock orientation; the center holds your data.",
+      "claims": ["C01", "C02"],
+      "visual": {
+        "technique": "fullscreen_motion_graphic",
+        "description": "Animated 2D vector QR matrix builds module-by-module (21x21 to 177x177); three corner finder patterns pulse electric blue showing 1:1:3:1:1 ratio and 4-module quiet zone; center data modules illuminate.",
+        "clips": [{"asset_id": "A11", "in_s": 0.0, "out_s": 6.767, "role": "vector_animation"}]
+      },
+      "motion": "Vector grid scales smoothly, corner squares pulse on 'Three corner squares' (~7.45s), center data cells sweep on 'center holds your data' (~9.9s).",
+      "on_screen_text": ["GRID OF MODULES", "21×21 TO 177×177", "3 CORNER LOCKS · 1:1:3:1:1"],
+      "source_label": "DENSO WAVE · qrcode.com",
+      "transition_out": "zoom_dissolve",
+      "sound": {"music": "groove_a", "sfx": ["sfx_03@7.45s"], "ducking": true},
+      "requirements_covered": ["R1", "R2", "R6", "R8", "R9"],
+      "status": "audio_synced"
+    },
+    {
+      "id": "S03",
+      "start_s": 11.267,
+      "end_s": 19.7,
+      "start_frame": 338,
+      "duration_frames": 253,
+      "purpose": "Explain hidden Reed-Solomon repair data and the four official restoration levels (L/M/Q/H)",
+      "narration": "Hidden inside is Reed-Solomon error correction: backup codewords built for space signals. Four levels restore roughly seven to thirty percent.",
+      "claims": ["C03", "C04"],
+      "visual": {
+        "technique": "fullscreen_motion_graphic",
+        "description": "Animated data block splits into Data Codewords (#F4F2ED) + 2x Reed-Solomon Parity Codewords (#2B3DFF), then transitions to a 4-bar restoration chart (L ~7%, M ~15%, Q ~25%, H ~30%).",
+        "clips": [{"asset_id": "A11", "in_s": 0.0, "out_s": 8.433, "role": "vector_animation"}]
+      },
+      "motion": "Codeword blocks split apart smoothly at ~12.3s; four restoration bars animate sequentially from 16.8s to 19.6s synced to speech.",
+      "on_screen_text": ["REED–SOLOMON", "2× BACKUP PARITY", "L ~7% · M ~15% · Q ~25% · H ~30%"],
+      "source_label": "DENSO WAVE · qrcode.com",
+      "transition_out": "vertical_wipe",
+      "sound": {"music": "drive_b", "sfx": ["sfx_04@12.30s", "sfx_05@17.45s"], "ducking": true},
+      "requirements_covered": ["R1", "R2", "R6", "R8", "R9"],
+      "status": "audio_synced"
+    },
+    {
+      "id": "S04",
+      "start_s": 19.7,
+      "end_s": 25.367,
+      "start_frame": 591,
+      "duration_frames": 170,
+      "purpose": "Show why higher protection grows the grid and survives scratches in our real local test",
+      "narration": "Higher levels grow the grid. In our local test, Level L failed this scratch, while Level H passed.",
+      "claims": ["C04", "C05", "C08"],
+      "visual": {
+        "technique": "mixed",
+        "description": "Side-by-side real test cards: qr_L_scratch.png (25x25 modules, 4.08% altered, FAIL in #EF4444) vs qr_H_scratch.png (33x33 modules, 3.06% altered, PASS in #2B3DFF).",
+        "clips": [
+          {"asset_id": "A02", "in_s": 0.0, "out_s": 5.667, "role": "real_demo_fail"},
+          {"asset_id": "A01", "in_s": 0.0, "out_s": 5.667, "role": "real_demo_pass"}
+        ]
+      },
+      "motion": "Two real QR cards slide in; L card flashes #EF4444 FAIL at ~22.75s, H card locks #2B3DFF PASS at ~24.6s.",
+      "on_screen_text": ["LEVEL L (25×25): FAIL", "LEVEL H (33×33): PASS"],
+      "source_label": "LOCAL TEST · zxing-cpp 3.2.1",
+      "transition_out": "horizontal_wipe",
+      "sound": {"music": "drive_b", "sfx": ["sfx_06@22.75s", "sfx_07@24.60s"], "ducking": true},
+      "requirements_covered": ["R1", "R2", "R6", "R7", "R8"],
+      "status": "audio_synced"
+    },
+    {
+      "id": "S05",
+      "start_s": 25.367,
+      "end_s": 31.533,
+      "start_frame": 761,
+      "duration_frames": 185,
+      "purpose": "Show how a center logo uses the Level H error-correction budget",
+      "narration": "A center logo works the same way. It covers modules that Level H's thirty-percent budget can rebuild.",
+      "claims": ["C04", "C06", "C08"],
+      "visual": {
+        "technique": "mixed",
+        "description": "Real qr_H_logo38.png (14.39% interior covered -> PASS) alongside real qr_Q_logo38.png (14.52% -> FAIL) and an animated Level H ~30% repair budget meter.",
+        "clips": [
+          {"asset_id": "A03", "in_s": 0.0, "out_s": 6.166, "role": "real_demo_logo_pass"},
+          {"asset_id": "A04", "in_s": 0.0, "out_s": 6.166, "role": "real_demo_logo_fail"}
+        ]
+      },
+      "motion": "Logo QR card springs into focus; repair budget bar fills smoothly to 14.39% / ~30% (PASS) while L/M/Q show FAIL.",
+      "on_screen_text": ["CENTER LOGO: 14.39%", "L/M/Q: FAIL · H: PASS"],
+      "source_label": "LOCAL TEST · zxing-cpp 3.2.1",
+      "transition_out": "crisp_cut",
+      "sound": {"music": "peak_c", "sfx": ["sfx_08@27.30s"], "ducking": true},
+      "requirements_covered": ["R1", "R2", "R6", "R7", "R8"],
+      "status": "audio_synced"
+    },
+    {
+      "id": "S06",
+      "start_s": 31.533,
+      "end_s": 41.067,
+      "start_frame": 946,
+      "duration_frames": 286,
+      "purpose": "Show where the limit is (extra damage + corner finder failure) and deliver clear payoff",
+      "narration": "But QR codes don't always survive. Add extra scratches past the limit, or erase a corner square, and scanning fails. It's math, not magic.",
+      "claims": ["C06", "C07", "C08"],
+      "visual": {
+        "technique": "mixed",
+        "description": "Beat A (frames 0-125): qr_H_logo38_plus_scratch.png (20.21% -> FAIL); Beat B (frames 125-210): qr_H_finder_erased.png (3.03% corner -> FAIL); Beat C (frames 210-286): bold kinetic payoff lockup.",
+        "clips": [
+          {"asset_id": "A05", "in_s": 0.0, "out_s": 4.167, "role": "real_demo_limit"},
+          {"asset_id": "A06", "in_s": 0.0, "out_s": 2.833, "role": "real_demo_finder_fail"}
+        ]
+      },
+      "motion": "Failure cards swap crisply on narration cues with #EF4444 FAIL tags; final 2.5 s resolves cleanly to editorial payoff lockup.",
+      "on_screen_text": ["LOGO + SCRATCH: FAIL", "CORNER ERASED (3.03%): FAIL", "IT'S MATH, NOT MAGIC"],
+      "source_label": "DENSO WAVE + LOCAL TEST",
+      "transition_out": "clean_end",
+      "sound": {"music": "outro_resolve", "sfx": ["sfx_09@34.60s", "sfx_10@39.20s"], "ducking": true},
+      "requirements_covered": ["R1", "R2", "R6", "R7", "R8", "R10"],
+      "status": "audio_synced"
+    }
+  ]
+}

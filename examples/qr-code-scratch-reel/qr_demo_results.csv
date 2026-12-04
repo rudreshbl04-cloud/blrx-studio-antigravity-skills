@@ -1,0 +1,27 @@
+test_id,level,official_ec_pct,version,grid_modules,damage_type,interior_area_altered_pct,pass,decoded_text,image_path
+L_clean,L,~7%,2,25x25,Clean baseline,0.0,True,https://www.qrcode.com/en/about/,<PROJECT_ROOT>/qr-code-scratch-reel/03_assets/demo/images/qr_L_clean.png
+L_scratch,L,~7%,2,25x25,Diagonal cross scratch (28px),4.08,False,,<PROJECT_ROOT>/qr-code-scratch-reel/03_assets/demo/images/qr_L_scratch.png
+L_logo28,L,~7%,2,25x25,Center logo (28% width),8.53,False,,<PROJECT_ROOT>/qr-code-scratch-reel/03_assets/demo/images/qr_L_logo28.png
+L_logo38,L,~7%,2,25x25,Center logo (38% width),14.57,False,,<PROJECT_ROOT>/qr-code-scratch-reel/03_assets/demo/images/qr_L_logo38.png
+L_cover35,L,~7%,2,25x25,Covered data block (35% width),12.43,False,,<PROJECT_ROOT>/qr-code-scratch-reel/03_assets/demo/images/qr_L_cover35.png
+L_cover55,L,~7%,2,25x25,Covered data block (55% width),30.53,False,,<PROJECT_ROOT>/qr-code-scratch-reel/03_assets/demo/images/qr_L_cover55.png
+M_clean,M,~15%,3,29x29,Clean baseline,0.0,True,https://www.qrcode.com/en/about/,<PROJECT_ROOT>/qr-code-scratch-reel/03_assets/demo/images/qr_M_clean.png
+M_scratch,M,~15%,3,29x29,Diagonal cross scratch (28px),4.42,False,,<PROJECT_ROOT>/qr-code-scratch-reel/03_assets/demo/images/qr_M_scratch.png
+M_logo28,M,~15%,3,29x29,Center logo (28% width),8.07,False,,<PROJECT_ROOT>/qr-code-scratch-reel/03_assets/demo/images/qr_M_logo28.png
+M_logo38,M,~15%,3,29x29,Center logo (38% width),14.82,False,,<PROJECT_ROOT>/qr-code-scratch-reel/03_assets/demo/images/qr_M_logo38.png
+M_cover35,M,~15%,3,29x29,Covered data block (35% width),12.34,False,,<PROJECT_ROOT>/qr-code-scratch-reel/03_assets/demo/images/qr_M_cover35.png
+M_cover55,M,~15%,3,29x29,Covered data block (55% width),30.44,False,,<PROJECT_ROOT>/qr-code-scratch-reel/03_assets/demo/images/qr_M_cover55.png
+Q_clean,Q,~25%,3,29x29,Clean baseline,0.0,True,https://www.qrcode.com/en/about/,<PROJECT_ROOT>/qr-code-scratch-reel/03_assets/demo/images/qr_Q_clean.png
+Q_scratch,Q,~25%,3,29x29,Diagonal cross scratch (28px),3.68,True,https://www.qrcode.com/en/about/,<PROJECT_ROOT>/qr-code-scratch-reel/03_assets/demo/images/qr_Q_scratch.png
+Q_logo28,Q,~25%,3,29x29,Center logo (28% width),8.3,True,https://www.qrcode.com/en/about/,<PROJECT_ROOT>/qr-code-scratch-reel/03_assets/demo/images/qr_Q_logo28.png
+Q_logo38,Q,~25%,3,29x29,Center logo (38% width),14.52,False,,<PROJECT_ROOT>/qr-code-scratch-reel/03_assets/demo/images/qr_Q_logo38.png
+Q_cover35,Q,~25%,3,29x29,Covered data block (35% width),12.34,True,https://www.qrcode.com/en/about/,<PROJECT_ROOT>/qr-code-scratch-reel/03_assets/demo/images/qr_Q_cover35.png
+Q_cover55,Q,~25%,3,29x29,Covered data block (55% width),30.44,False,,<PROJECT_ROOT>/qr-code-scratch-reel/03_assets/demo/images/qr_Q_cover55.png
+H_clean,H,~30%,4,33x33,Clean baseline,0.0,True,https://www.qrcode.com/en/about/,<PROJECT_ROOT>/qr-code-scratch-reel/03_assets/demo/images/qr_H_clean.png
+H_scratch,H,~30%,4,33x33,Diagonal cross scratch (28px),3.06,True,https://www.qrcode.com/en/about/,<PROJECT_ROOT>/qr-code-scratch-reel/03_assets/demo/images/qr_H_scratch.png
+H_logo28,H,~30%,4,33x33,Center logo (28% width),7.77,True,https://www.qrcode.com/en/about/,<PROJECT_ROOT>/qr-code-scratch-reel/03_assets/demo/images/qr_H_logo28.png
+H_logo38,H,~30%,4,33x33,Center logo (38% width),14.39,True,https://www.qrcode.com/en/about/,<PROJECT_ROOT>/qr-code-scratch-reel/03_assets/demo/images/qr_H_logo38.png
+H_cover35,H,~30%,4,33x33,Covered data block (35% width),12.28,True,https://www.qrcode.com/en/about/,<PROJECT_ROOT>/qr-code-scratch-reel/03_assets/demo/images/qr_H_cover35.png
+H_cover55,H,~30%,4,33x33,Covered data block (55% width),30.38,False,,<PROJECT_ROOT>/qr-code-scratch-reel/03_assets/demo/images/qr_H_cover55.png
+H_logo38_plus_scratch,H,~30%,4,33x33,Center logo (38% width) + extra outer scratches,20.21,False,,<PROJECT_ROOT>/qr-code-scratch-reel/03_assets/demo/images/qr_H_logo38_plus_scratch.png
+H_finder_erased,H,~30%,4,33x33,Top-left finder pattern erased,3.03,False,,<PROJECT_ROOT>/qr-code-scratch-reel/03_assets/demo/images/qr_H_finder_erased.png
