@@ -17,7 +17,7 @@ An exit code `0` is never proof. Every video passes both automated FFmpeg diagno
 
 ## Anti-AI-Look Gates (`G1–G10`) & Stage 8 Multi-Round Review
 - **G1–G7:** Storyboard variety table (`>= 5` shot/layout types per `40 s`, `>= 2` real-world scenes or logged exception), 3-frame style test (`G2`), draft 1 fps contact sheet (`G3`), text size scan `>= 40 px` (`G4`), longest hold `<= 3 s` (`G5`), varied headlines (`G6`), layered audio (`G7`).
-- **Stage 8 Review Discipline:** Minimum **2 review rounds** logged in `08_qa/review-log.md`; `~180 px` 1 fps phone contact sheet (`G8`); slide-deck/template tell scan (`G9`); distraction recall test (`G10`); fresh-reviewer critique returning **3 worst problems with timestamps**; growing ban list; `"change numbers, not structure"` fixes; 5 human-eye questions; and `>= 3` things a viewer might dislike.
+- **Stage 8 Review Discipline:** Minimum **2 review rounds** logged in `08_qa/review-log.md`; `~180 px` 1 fps phone contact sheet (`G8`); template tell scan (`G9`); recall test (`G10`); builder versus fresh reviewer critique returning the top 3 issues with timestamps; growing ban list; **adjust values before redesigning** fixes; 5 human-eye questions; and `>= 3` things a viewer might dislike.
 
 ## 100-Point Scorecard (`100` Only With Full Evidence)
 - **Technical (30)** · **Accuracy & Honesty (20)** · **Creative (30)** · **Brand (10)** · **Compliance & Delivery (10)**.

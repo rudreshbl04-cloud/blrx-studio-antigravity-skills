@@ -63,6 +63,12 @@ FORBIDDEN_STRINGS = [
     r"woopsocial",
     r"vyralcontent\.com",
     r"utm_source",
+    r"change numbers, not structure",
+    r"distraction test",
+    r"slide-deck",
+    r"maker and checker",
+    r"\bthe spine\b",
+    r"quality bar",
 ]
 
 SECRET_PATTERNS = [

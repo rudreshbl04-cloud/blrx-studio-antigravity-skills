@@ -19,7 +19,7 @@ Run after `blrx-start` confirms `CREATE` or `HYBRID` mode.
 5. **Graphics & Animation:** Run Gate `G2` (3-frame style test) and Gate `G4` (`>= 40 px` text, `>= 56 px` captions); build one scene at a time (draft first) inside safe area; use FFmpeg fallback if Remotion is unavailable.
 6. **Edit & Assemble:** Assemble from `scene_spec.json`, run draft QA + Gates `G3` (1 fps contact sheet), `G5` (`<= 3 s` hold), `G7` (ambience/SFX).
 7. **Final Render & Technical QA:** Render platform preset (`1080x1920 @ 30 fps H.264 yuv420p AAC`), run full `blrx-qa-scorecard` technical checks.
-8. **Creative Review, Repair, Scorecard:** Minimum 2 review rounds logged in `08_qa/review-log.md`, phone-size `~180 px` sheet (`G8`), template tells (`G9`), distraction test (`G10`), `"change numbers, not structure"` fixes, and evidence-backed 100-point scorecard.
+8. **Creative Review, Repair, Scorecard:** Minimum 2 review rounds logged in `08_qa/review-log.md`, phone-size `~180 px` sheet (`G8`), template tells (`G9`), recall test (`G10`), builder versus fresh reviewer critique, **adjust values before redesigning** fixes, and evidence-backed 100-point scorecard.
 9. **Posting Package & Backup:** Follow `blrx-posting-package` (`posting_package.md`, SHA256, `09_archive/`). **Never upload.**
 
 Detailed checklists: [stage_playbooks.md](./references/stage_playbooks.md).

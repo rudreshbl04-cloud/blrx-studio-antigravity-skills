@@ -14,6 +14,6 @@
 
 ## Stage 8 Multi-Round Gates (G8–G10)
 - **G8 (Phone Contact Sheet):** `1 fps` sheet at `~180 px` tile width (`scale=180:-1`).
-- **G9 (Slide-Deck / Template Tell Scan):** Remove corner pills/version tags, stacked tracked-caps kickers, `02 / 05` counters, persistent bars, static left headlines beside media, linear progress bars, typed headlines, and generic zinc `label: value` cards (authentic UI captures exempt).
-- **G10 (Distraction Test):** Recall the on-screen words from memory after viewing sheets before re-reading the brief; tone down motion if motion hides the message.
-- **Multi-Round Protocol:** Minimum `2` review rounds logged in `08_qa/review-log.md`; fresh-reviewer critique sees only sheets + brief and returns 3 worst problems with timestamps; fix with `"change numbers, not structure"`; add repeating defects to a growing ban list in `00_admin/deviation_log.md`.
+- **G9 (Template Tell Scan):** Remove corner pills/version tags, stacked tracked-caps kickers, `02 / 05` counters, persistent bars, static left headlines beside media, linear progress bars, typed headlines, and generic zinc `label: value` cards (authentic UI captures exempt).
+- **G10 (Recall Test):** Recall the on-screen words from memory after viewing sheets before re-reading the brief; tone down motion if motion hides the message.
+- **Multi-Round Protocol:** Minimum `2` review rounds logged in `08_qa/review-log.md`; builder versus fresh reviewer pass (fresh reviewer sees only sheets + brief and returns top 3 issues with timestamps); **adjust values before redesigning** (tune durations, curves, positions, or holds before rewriting scenes); add repeating defects to a growing ban list in `00_admin/deviation_log.md`.
