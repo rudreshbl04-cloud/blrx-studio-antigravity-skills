@@ -1,6 +1,6 @@
 ---
 name: blrx-master-system
-description: Core BLRX Studio production governance: authority order, 14 anti-failure rules, Requirements Lock, scene_spec.json single source of truth, failure playbook (2-attempt rule), and graceful tool fallbacks.
+description: "Core BLRX Studio production governance: authority order, 14 anti-failure rules, Requirements Lock, scene_spec.json single source of truth, failure playbook (2-attempt rule), and graceful tool fallbacks."
 ---
 
 # BLRX Master System

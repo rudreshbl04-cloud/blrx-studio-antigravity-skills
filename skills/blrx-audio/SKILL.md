@@ -1,6 +1,6 @@
 ---
 name: blrx-audio
-description: Free-only audio production workflow for BLRX Studio (Stage 4 & E4): voice selection, ffprobe duration reconciliation, local Whisper timestamps, licensed music, event-synced SFX map, FFmpeg sidechain ducking, and -14 LUFS loudness checks.
+description: "Free-only audio production workflow for BLRX Studio (Stage 4 & E4): voice selection, ffprobe duration reconciliation, local Whisper timestamps, licensed music, event-synced SFX map, FFmpeg sidechain ducking, and -14 LUFS loudness checks."
 ---
 
 # BLRX Audio — Voice, Music, SFX & Mixing

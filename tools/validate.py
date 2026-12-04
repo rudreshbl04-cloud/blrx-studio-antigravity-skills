@@ -100,7 +100,10 @@ def check_frontmatter(skill_md: Path, errors: list[str]) -> None:
     if not desc_m:
         errors.append(f"{skill_md}: missing single-line 'description' in frontmatter")
     else:
-        desc = desc_m.group(1).strip().strip('"').strip("'")
+        raw_desc = desc_m.group(1).strip()
+        if not ((raw_desc.startswith('"') and raw_desc.endswith('"')) or (raw_desc.startswith("'") and raw_desc.endswith("'"))) and ": " in raw_desc:
+            errors.append(f"{skill_md}: unquoted description contains ': ' (breaks strict YAML parsers)")
+        desc = raw_desc.strip('"').strip("'")
         if len(desc) > MAX_DESC_CHARS:
             errors.append(f"{skill_md}: description length {len(desc)} > {MAX_DESC_CHARS}")
 

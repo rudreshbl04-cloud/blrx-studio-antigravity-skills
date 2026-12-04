@@ -1,6 +1,6 @@
 ---
 name: blrx-style-profiles
-description: Per-project look-and-feel manager (6 presets: Editorial Dark, Paper Light, Neon Night, Warm Documentary, Pop Sticker, Minimal Mono; custom look; or user-supplied reference video matching). Writes 00_admin/style_profile.md and enforces universal legibility and safe areas.
+description: "Per-project look-and-feel manager (6 presets: Editorial Dark, Paper Light, Neon Night, Warm Documentary, Pop Sticker, Minimal Mono; custom look; or user-supplied reference video matching). Writes 00_admin/style_profile.md and enforces universal legibility and safe areas."
 ---
 
 # BLRX Style Profiles

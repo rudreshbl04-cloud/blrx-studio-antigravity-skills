@@ -1,6 +1,6 @@
 ---
 name: blrx-posting-package
-description: Stage 9 and E7 delivery preparation (never uploads): re-verifies platform specs and AI-disclosure rules from official help pages, compiles captions/hashtags/SRT/alt-text/credits, computes SHA256 hashes, and archives locally under 09_archive.
+description: "Stage 9 and E7 delivery preparation (never uploads): re-verifies platform specs and AI-disclosure rules from official help pages, compiles captions/hashtags/SRT/alt-text/credits, computes SHA256 hashes, and archives locally under 09_archive."
 ---
 
 # BLRX Posting Package & Local Backup (Never Uploads)
