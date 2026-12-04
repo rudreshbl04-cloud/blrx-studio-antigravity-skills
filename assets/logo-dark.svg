@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="BLRX Studio Mark Dark">
+  <rect width="128" height="128" rx="24" fill="#0B0B0E"/>
+  <rect x="10" y="10" width="108" height="108" rx="18" fill="none" stroke="#24242B" stroke-width="3"/>
+  <rect x="26" y="26" width="22" height="76" rx="4" fill="#F4F2ED"/>
+  <polygon points="56,36 102,64 56,92" fill="#2B3DFF"/>
+  <rect x="86" y="26" width="16" height="16" rx="4" fill="#5A6BFF"/>
+</svg>

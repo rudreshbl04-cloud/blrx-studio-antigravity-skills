@@ -1,0 +1,30 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# Python / Node / Local Caches
+__pycache__/
+*.py[cod]
+.venv*/
+node_modules/
+npm-debug.log*
+
+# Media / Renders / Models / Personal State
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.ttf
+*.otf
+*.woff2
+.env
+.env.*
+blrx_settings.json
+_test/
+99_temp/
